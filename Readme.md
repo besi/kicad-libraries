@@ -45,7 +45,7 @@
     git submodule add https://github.com/besi/kicad-tpa3110             lib/tpa3110
     git submodule add https://github.com/besi/kicad-hw357               lib/hw357
     git submodule add https://github.com/besi/kicad-uda1334             lib/uda1334
-    
+    git submodule add https://github.com/besi/kicad-esp32s3-supermini   lib/esp32s3-supermini    
 Synchronise the git submodules
 
     git submodule update --init --recursive

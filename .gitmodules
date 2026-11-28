@@ -133,3 +133,6 @@
 [submodule "lib/rx480"]
 	path = lib/rx480
 	url = https://github.com/besi/kicad-rx480
+[submodule "lib/esp32s3-supermini"]
+	path = lib/esp32s3-supermini
+	url = https://github.com/besi/kicad-esp32s3-supermini

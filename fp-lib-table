@@ -42,4 +42,5 @@
   (lib (name "tpa3110")(type "KiCad")(uri "${KIPRJMOD}/lib/tpa3110/tpa3110.pretty")(options "")(descr ""))
   (lib (name "uda1334")(type "KiCad")(uri "${KIPRJMOD}/lib/uda1334/uda1334.pretty")(options "")(descr ""))
   (lib (name "rx480")(type "KiCad")(uri "${KIPRJMOD}/lib/rx480/rx480.pretty")(options "")(descr ""))
+  (lib (name "esp32s3-supermini")(type "KiCad")(uri "${KIPRJMOD}/lib/esp32s3-supermini/esp32s3-supermini.pretty")(options "")(descr ""))
 )
