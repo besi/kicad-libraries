@@ -136,3 +136,6 @@
 [submodule "lib/esp32s3-supermini"]
 	path = lib/esp32s3-supermini
 	url = https://github.com/besi/kicad-esp32s3-supermini
+[submodule "lib/nrf24l01"]
+	path = lib/nrf24l01
+	url = https://github.com/besi/kicad-nrf24l01

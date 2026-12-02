@@ -43,4 +43,5 @@
   (lib (name "uda1334")(type "KiCad")(uri "${KIPRJMOD}/lib/uda1334/uda1334.pretty")(options "")(descr ""))
   (lib (name "rx480")(type "KiCad")(uri "${KIPRJMOD}/lib/rx480/rx480.pretty")(options "")(descr ""))
   (lib (name "esp32s3-supermini")(type "KiCad")(uri "${KIPRJMOD}/lib/esp32s3-supermini/esp32s3-supermini.pretty")(options "")(descr ""))
+  (lib (name "nrf24l01")(type "KiCad")(uri "${KIPRJMOD}/lib/nrf24l01/nrf24l01.pretty")(options "")(descr ""))
 )
